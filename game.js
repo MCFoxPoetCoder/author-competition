@@ -18,7 +18,7 @@
   var PHASE1_NOTE  = C.phase1Note        || '';
   var TIMER_ALERT  = C.timerAlertText    || "Time\u2019s up! Begin Phase\u00a02.";
 
-  // ── Shared team colours (eight slots, same across all authors) ─
+  // ── Shared team colors (eight slots, same across all authors) ──
   var TEAM_COLORS = [
     { bg: '#D18080', border: '#b05050' },  // Crimson  (Blood)
     { bg: '#FFE791', border: '#c8a800' },  // Gold     (Yellow Bile)
@@ -487,11 +487,13 @@
                             + currentGameData[i][2]
                             + currentGameData[i][3];
     }
-    saveState();
     hideAllPages();
     document.getElementById('scoreboard-page').style.display = 'block';
     buildScoreboard(currentGameData, 'scoreboard-table-container');
     updateScoreboardButton();
+    // Save AFTER switching pages so a refresh resumes on the scoreboard,
+    // not back on the round page.
+    saveState();
   }
 
   function buildScoreboard(data, containerId) {

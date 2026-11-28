@@ -1,0 +1,75 @@
+/* ================================================================
+   shakespeare.css — Shakespeare parchment & Renaissance theme
+   Overrides CSS variables defined in base.css.
+   ================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap');
+
+:root {
+  /* Layout & background */
+  --body-bg          : #f4e8d1;
+  --body-bg-image    : url('https://www.transparenttextures.com/patterns/old-wall.png');
+  --body-text        : #333;
+  --body-margin      : 40px 20px;
+
+  /* Container */
+  --container-bg     : #fffdf8;
+  --container-border : #8d6e63;
+  --container-shadow : rgba(0,0,0,0.2);
+
+  /* Typography */
+  --heading-font     : 'Cinzel', serif;
+  --heading-color    : #3e2723;
+  --body-font        : Arial, sans-serif;
+
+  /* Buttons */
+  --btn-bg           : #8d6e63;
+  --btn-hover        : #5d4037;
+  --btn-text         : white;
+  --btn-font         : 'Cinzel', serif;
+
+  /* Navigation / badges */
+  --nav-bg           : #5d4037;
+  --nav-text         : #FFE791;
+
+  /* Inputs */
+  --input-border     : #ccc;
+  --input-bg         : #fcf8f2;
+  --input-text       : #333;
+
+  /* Fact grid */
+  --fact-list-bg     : #fffdf8;
+  --fact-input-bg    : #fcf8f2;
+  --fact-input-text  : #333;
+  --add-fact-bg      : #f5ede0;
+  --add-fact-text    : #8d6e63;
+  --add-fact-hover   : #ede0d0;
+
+  /* Timer */
+  --timer-color      : #d32f2f;
+  --timer-warn-color : #e65100;
+
+  /* Scoreboard */
+  --sb-header-bg     : #e9ecef;
+  --sb-leader-row-bg : #fff3cd;
+  --sb-leader-total  : #ffc107;
+  --sb-total-bg      : #d4edda;
+
+  /* Modal */
+  --modal-bg         : #fffdf8;
+  --modal-border     : #8d6e63;
+  --modal-text       : #333;
+
+  /* Restore banner */
+  --restore-bg       : #fff3cd;
+  --restore-border   : #f9a825;
+
+  /* Winner */
+  --winner-grad-a    : #8d6e63;
+  --winner-grad-b    : #5d4037;
+  --winner-text      : #FFE791;
+
+  /* Demo banner */
+  --demo-banner-bg   : #e65100;
+  --demo-banner-text : white;
+}

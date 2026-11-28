@@ -1,0 +1,116 @@
+/* ================================================================
+   dickens.css — Charles Dickens: gaslit Victorian London theme
+   Mid-tone: London fog backdrop, cream "paper" containers,
+   iron-blue ink, and amber gaslight accents.
+   Overrides CSS variables defined in ../base.css.
+   ================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  /* Layout & background: London fog */
+  --body-bg          : #7b8790;
+  --body-bg-image    : url('https://www.transparenttextures.com/patterns/concrete-wall.png');
+  --body-text        : #2b2620;
+  --body-margin      : 40px 20px;
+
+  /* Container: cream paper framed in wrought iron */
+  --container-bg     : #f7f0e1;
+  --container-border : #2f3e4c;
+  --container-shadow : rgba(20,28,36,0.45);
+
+  /* Typography */
+  --heading-font     : 'Playfair Display', Georgia, serif;
+  --heading-color    : #1f2d3a;
+  --body-font        : 'Libre Baskerville', Georgia, serif;
+
+  /* Buttons */
+  --btn-bg           : #34495a;
+  --btn-hover        : #1f2d3a;
+  --btn-text         : #f7f0e1;
+  --btn-font         : 'Playfair Display', Georgia, serif;
+
+  /* Navigation / badges: gaslight amber on iron */
+  --nav-bg           : #1f2d3a;
+  --nav-text         : #f0b44c;
+
+  /* Inputs */
+  --input-border     : #b7aa8e;
+  --input-bg         : #fbf6e9;
+  --input-text       : #2b2620;
+
+  /* Fact grid */
+  --fact-list-bg     : #fbf6e9;
+  --fact-input-bg    : #fffaf0;
+  --fact-input-text  : #2b2620;
+  --add-fact-bg      : #efe3c8;
+  --add-fact-text    : #6b4a12;
+  --add-fact-hover   : #e5d6b3;
+
+  /* Timer */
+  --timer-color      : #a8321f;
+  --timer-warn-color : #c8721a;
+
+  /* Scoreboard */
+  --sb-header-bg     : #e4d9c0;
+  --sb-leader-row-bg : #fbe8bd;
+  --sb-leader-total  : #e8a93a;
+  --sb-total-bg      : #dde6dc;
+
+  /* Modal */
+  --modal-bg         : #f7f0e1;
+  --modal-border     : #2f3e4c;
+  --modal-text       : #2b2620;
+
+  /* Restore banner */
+  --restore-bg       : #fbe8bd;
+  --restore-border   : #c8872a;
+
+  /* Winner */
+  --winner-grad-a    : #34495a;
+  --winner-grad-b    : #1f2d3a;
+  --winner-text      : #f0b44c;
+
+  /* Demo banner */
+  --demo-banner-bg   : #b4531a;
+  --demo-banner-text : #ffffff;
+}
+
+/* ── Dickens-specific touches ─────────────────────────────────── */
+
+/* Victorian double rule instead of a plain line */
+hr {
+  border     : 0;
+  border-top : 3px double #8a6f3b;
+  margin     : 18px 0;
+}
+
+h1, h2, h3 { letter-spacing: 0.01em; }
+
+/* Author portrait: oval framed in iron, softened like an old photograph */
+.author-portrait {
+  width         : 150px;
+  border-radius : 50%;
+  border        : 3px solid #2f3e4c;
+  margin-top    : 10px;
+  filter        : sepia(25%) contrast(1.05);
+}
+
+/* Serif face inside form fields so they match the page */
+input.team-input,
+input.fact-input,
+input.score-input { font-family: var(--body-font); }
+
+/* Scoreboard borders in warm tan rather than black */
+.scoreboard-table td,
+.scoreboard-table th { border-color: #b7aa8e; }
+
+/* Links */
+a       { color: #7a4b0c; }
+a:hover { color: #b4531a; }
+
+/* Disabled buttons: muted iron rather than flat grey */
+button:disabled { background-color: #7d8a94; }
+
+/* Floating rules button glows slightly like a gas lamp */
+#rules-float-btn { box-shadow: 0 4px 14px rgba(240,180,76,0.35); }
